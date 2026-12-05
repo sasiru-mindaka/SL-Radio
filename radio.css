@@ -104,6 +104,36 @@ body {
     font-size: 1.5em;
 }
 
+.lang-filters {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 18px;
+}
+
+.lang-filter-btn {
+    background-color: #2a2a2a;
+    color: var(--color-text-secondary);
+    border: 1px solid #3a3a3a;
+    padding: 8px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: 600;
+    transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.lang-filter-btn:hover {
+    border-color: var(--color-accent);
+    color: var(--color-text-primary);
+}
+
+.lang-filter-btn.active {
+    background-color: var(--color-accent);
+    border-color: var(--color-accent);
+    color: #fff;
+}
+
 .channel-grid {
     grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); 
     display: grid;

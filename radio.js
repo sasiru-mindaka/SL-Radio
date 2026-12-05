@@ -316,16 +316,33 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 
-    // 5.5 Search Filter
-    searchInput.addEventListener('input', (e) => {
-        const searchTerm = e.target.value.toLowerCase().trim();
+    // 5.5 Search + Language Filter (combined)
+    const langFilterButtons = document.querySelectorAll('.lang-filter-btn');
+    let currentLangFilter = 'all';
+
+    function applyFilters() {
+        const searchTerm = searchInput.value.toLowerCase().trim();
         channelItems.forEach(item => {
             const channelName = item.getAttribute('data-name').toLowerCase();
-            if (channelName.includes(searchTerm)) {
+            const channelLang = item.getAttribute('data-lang') || 'si';
+            const matchesSearch = channelName.includes(searchTerm);
+            const matchesLang = currentLangFilter === 'all' || channelLang === currentLangFilter;
+            if (matchesSearch && matchesLang) {
                 item.classList.remove('hidden');
             } else {
                 item.classList.add('hidden');
             }
+        });
+    }
+
+    searchInput.addEventListener('input', applyFilters);
+
+    langFilterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            langFilterButtons.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            currentLangFilter = btn.getAttribute('data-lang');
+            applyFilters();
         });
     });
 
