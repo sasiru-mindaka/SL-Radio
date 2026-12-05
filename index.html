@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SL Radio Live</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="radio.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <h1>SL Radio <span class="highlight">Live</span></h1>
+        </div>
+        <div class="search-container">
+            <input type="text" id="search-input" placeholder="නාලිකා සොයන්න...">
+            <button id="search-button"><i class="fas fa-search"></i></button>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="message-overlay" id="message-overlay">
+            <div class="message-box" id="message-box">
+                <div id="message-content">
+                    <p id="message-text">Please check the internet connection.</p>
+                    <div class="message-actions" id="message-actions">
+                        <button id="default-ok-btn" style="display: none;">හරි</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="channel-grid-box">
+            <h2>Live every day</h2>
+            <div class="channel-grid" id="channel-grid">
+                
+                <div class="channel-item" data-name="Hiru FM" 
+                    data-logo="https://yt3.googleusercontent.com/MF8x_rMfnNPmv8ySRYmMjLpT9KOzkqIqypI4sU3jlYpe0MF8mFvPzgkv_pw2gbfADTn9vzAqRGo=s900-c-k-c0x00ffffff-no-rj" 
+                    data-stream-url="https://radio.lotustechnologieslk.net:2020/stream/hirufmgarden/stream/1/">
+                    <img src="https://yt3.googleusercontent.com/MF8x_rMfnNPmv8ySRYmMjLpT9KOzkqIqypI4sU3jlYpe0MF8mFvPzgkv_pw2gbfADTn9vzAqRGo=s900-c-k-c0x00ffffff-no-rj" alt="Hiru FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Shaa FM" 
+                    data-logo="https://play-lh.googleusercontent.com/PgpI_bAxrb-z9oCTdFCUhHqyISSaJ_Q0rTAvCobrBll6k0PDcK7SDE2oLxT6XalHc3A" 
+                    data-stream-url="https://radio.lotustechnologieslk.net:2020/stream/shaafmgarden">
+                    <img src="https://play-lh.googleusercontent.com/PgpI_bAxrb-z9oCTdFCUhHqyISSaJ_Q0rTAvCobrBll6k0PDcK7SDE2oLxT6XalHc3A" alt="Shaa FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Siyatha FM" 
+                    data-logo="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/ac/9b/3fac9b7b-e782-60c2-e6f6-ba41616f2f30/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg" 
+                    data-stream-url="https://dc02.onlineradio.voaplus.com/siyathafm">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/ac/9b/3fac9b7b-e782-60c2-e6f6-ba41616f2f30/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg" alt="Siyatha FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Sirasa FM" 
+                    data-logo="https://yt3.googleusercontent.com/89sD7ngODBZSLa6-6DI7lGxESg-uQLX7jRw_XokRdnl6YnFlIAErxuZl3g7QrHg_C5CzneRfyA=s900-c-k-c0x00ffffff-no-rj" 
+                    data-stream-url="https://mbc.thestreamtech.com:8087/stream/1/">
+                    <img src="https://yt3.googleusercontent.com/89sD7ngODBZSLa6-6DI7lGxESg-uQLX7jRw_XokRdnl6YnFlIAErxuZl3g7QrHg_C5CzneRfyA=s900-c-k-c0x00ffffff-no-rj" alt="Sirasa FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Y FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwGZe7_ZhwGuW_4wdOTUVC3pnG-Ab-FM6iNA&s" 
+                    data-stream-url="https://mbc.thestreamtech.com:7032/stream/1/">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSwGZe7_ZhwGuW_4wdOTUVC3pnG-Ab-FM6iNA&s" alt="Y FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="FM Derana" 
+                    data-logo="https://yt3.googleusercontent.com/ytc/AIdro_kiirtiRlCmMP_qYzdEtFqTQqawhcno6lvd5RCy2VqFhDo=s900-c-k-c0x00ffffff-no-rj" 
+                    data-stream-url="https://cp12.serverse.com/proxy/fmderana/stream/1/">
+                    <img src="https://yt3.googleusercontent.com/ytc/AIdro_kiirtiRlCmMP_qYzdEtFqTQqawhcno6lvd5RCy2VqFhDo=s900-c-k-c0x00ffffff-no-rj" alt="FM Derana Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Shadda FM" 
+                    data-logo="https://yt3.googleusercontent.com/EeEpPIWmM-5uPy8nzr0-3D65e2KQ31k0i2KoxCrR1DbbXDgaNob35zBu8AuxKXCpJanW6Do7neE=s900-c-k-c0x00ffffff-no-rj" 
+                    data-stream-url="https://cp11.serverse.com/proxy/kqxjpewq?mp=/stream/1/">
+                    <img src="https://yt3.googleusercontent.com/EeEpPIWmM-5uPy8nzr0-3D65e2KQ31k0i2KoxCrR1DbbXDgaNob35zBu8AuxKXCpJanW6Do7neE=s900-c-k-c0x00ffffff-no-rj" alt="Shadda FM Logo">
+                </div>
+
+                <div class="channel-item" data-name="Rythem FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyzAe7psrHT9q2vh1S19vfeFC0YEDAYyRB9Q&s" 
+                    data-stream-url="https://srv01.onlineradio.voaplus.com/rhythmfm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyzAe7psrHT9q2vh1S19vfeFC0YEDAYyRB9Q&s" alt="Rythem FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Rangiri FM" 
+                    data-logo="https://www.rangirisrilanka.lk/img/rsl%20new%20logo.png" 
+                    data-stream-url="https://rangiri.radioca.st/stream/1/">
+                    <img src="https://www.rangirisrilanka.lk/img/rsl%20new%20logo.png" alt="Rangiri FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Rasa FM" 
+                    data-logo="https://yt3.googleusercontent.com/ytc/AIdro_lXA3q6Qcn9-i2UlL2PXNO-UuejgoJblVGIDPluxwy7xA=s900-c-k-c0x00ffffff-no-rj" 
+                    data-stream-url="https://sonic01.instainternet.com/8084/stream">
+                    <img src="https://yt3.googleusercontent.com/ytc/AIdro_lXA3q6Qcn9-i2UlL2PXNO-UuejgoJblVGIDPluxwy7xA=s900-c-k-c0x00ffffff-no-rj" alt="Rasa FM Logo">
+                </div>
+
+                <div class="channel-item" data-name="Lakhada FM" 
+                    data-logo="https://yt3.googleusercontent.com/cZGa9986DPo60GJtWi4jgo4wn7k0eVURXiTQY9yD8AH6RMR9eT2kaUTBseF0CRi_YDV6T8Gr=s900-c-k-c0x00ffffff-no-rj" 
+                    data-stream-url="https://cp12.serverse.com/proxy/itnfm?mp=/stream">
+                    <img src="https://yt3.googleusercontent.com/cZGa9986DPo60GJtWi4jgo4wn7k0eVURXiTQY9yD8AH6RMR9eT2kaUTBseF0CRi_YDV6T8Gr=s900-c-k-c0x00ffffff-no-rj" alt="Lakhada FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Gold FM" 
+                    data-logo="https://www.goldfm.lk/images/fbshare.jpg" 
+                    data-stream-url="https://radio.lotustechnologieslk.net:8000/stream/1/">
+                    <img src="https://www.goldfm.lk/images/fbshare.jpg" alt="Gold FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Krushi FM" 
+                    data-logo="https://listenonlineradio.com/wp-content/uploads/2020/01/Krushi-Radio.jpg" 
+                    data-stream-url="https://radioserver.krushiradio.lk:8000/radio.mp3">
+                    <img src="https://listenonlineradio.com/wp-content/uploads/2020/01/Krushi-Radio.jpg" alt="Krushi FM Logo">
+                </div>
+
+                <div class="channel-item" data-name="Vee FM" 
+                    data-logo="https://i0.wp.com/www.yatec.lk/eglopsoo/2024/03/vee-fm.jpg?w=840&ssl=1" 
+                    data-stream-url="https://dc1.serverse.com/proxy/fmlanka/stream/1/">
+                    <img src="https://i0.wp.com/www.yatec.lk/eglopsoo/2024/03/vee-fm.jpg?w=840&ssl=1" alt="Vee FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Suriyan FM" 
+                    data-logo="https://play-lh.googleusercontent.com/EgAO0As27QBAOCectL-VfjzxfCyZwpehmuuZbuzn0-VV0eVVZVt360GjOeyc8YwKzA" 
+                    data-stream-url="https://radio.lotustechnologieslk.net:2020/stream/sooriyanfmgarden/stream/1/">
+                    <img src="https://play-lh.googleusercontent.com/EgAO0As27QBAOCectL-VfjzxfCyZwpehmuuZbuzn0-VV0eVVZVt360GjOeyc8YwKzA" alt="Suriyan FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="City FM" 
+                    data-logo="https://static-media.streema.com/media/cache/b7/2c/b72c8706611aafbd911c15635eb90fa4.jpg" 
+                    data-stream-url="https://stream-178.zeno.fm/53g2h8033d0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1M2cyaDgwMzNkMHV2IiwiaG9zdCI6InN0cmVhbS0xNzguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IlQxRGN1XzNNUl9LM1hfNXdXbHRVM1EiLCJpYXQiOjE3NjU4MDExMzUsImV4cCI6MTc2NTgwMTE5NX0.nfK-geczzstqCLA6HS5SffOsgwV2ApBqVYUXs8i-01s">
+                    <img src="https://static-media.streema.com/media/cache/b7/2c/b72c8706611aafbd911c15635eb90fa4.jpg" alt="City FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Imal FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROz8CadB_zxaHVQElhg-vR8_uZWr4WtAElHg&s" 
+                    data-stream-url="https://centova71.instainternet.com/proxy/imaifmradio?mp=/stream/1/">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROz8CadB_zxaHVQElhg-vR8_uZWr4WtAElHg&s" alt="Imal FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Fox FM" 
+                    data-logo="https://cdn-profiles.tunein.com/s212868/images/logog.jpg?t=163647" 
+                    data-stream-url="https://cp11.serverse.com/proxy/foxfm/stream/;stream.mp3">
+                    <img src="https://cdn-profiles.tunein.com/s212868/images/logog.jpg?t=163647" alt="Fox FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Vasantham FM" 
+                    data-logo="https://dvw7f7sqjk3ag.cloudfront.net/images/radio/69068617.png" 
+                    data-stream-url="https://cp12.serverse.com/proxy/vasanthamfm/stream/1/">
+                    <img src="https://dvw7f7sqjk3ag.cloudfront.net/images/radio/69068617.png" alt="Vasantham FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Welada Sewaya FM" 
+                    data-logo="https://listenonlineradio.com/wp-content/uploads/Sinhala-Commercial-Service.jpg" 
+                    data-stream-url="https://stream-177.zeno.fm/fkq6fvc43d0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJma3E2ZnZjNDNkMHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImM5SnBueFljU0ZpcGNCSVp4eDMtUkEiLCJpYXQiOjE3NjU4MDEyOTUsImV4cCI6MTc2NTgwMTM1NX0.uoXyoqo0od7N58e42EGw_B_p1GATeGiUuNJd_YQlSlo">
+                    <img src="https://listenonlineradio.com/wp-content/uploads/Sinhala-Commercial-Service.jpg" alt="Welada Sewaya FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Sun FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzC0Teh7cafRL5fai-bL6ET1jerZVnEWa2Yg&s" 
+                    data-stream-url="https://radio.lotustechnologieslk.net:2020/stream/sunfmgarden/stream/1/">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzC0Teh7cafRL5fai-bL6ET1jerZVnEWa2Yg&s" alt="Sun FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="TNL FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCHI_DoEvFyanLbh0kvPYRPkMyyuFah8Fnqw&s" 
+                    data-stream-url="https://srv01.onlineradio.voaplus.com/tnlradio">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCHI_DoEvFyanLbh0kvPYRPkMyyuFah8Fnqw&s" alt="TNL FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Ran FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE2q8E4D4wrBz3kSqXwnPa0aK3DAzIf8V7uA&s" 
+                    data-stream-url="http://207.148.74.192:7860/ran.mp3">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQE2q8E4D4wrBz3kSqXwnPa0aK3DAzIf8V7uA&s" alt="Ran FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Neth FM" 
+                    data-logo="https://yt3.googleusercontent.com/ytc/AIdro_liPc0iL6g_q8DoXXrOY5Kt5gFvQmGQmr7nvL4TfQZ14w=s900-c-k-c0x00ffffff-no-rj" 
+                    data-stream-url="https://cp11.serverse.com/proxy/nethfm/stream">
+                    <img src="https://yt3.googleusercontent.com/ytc/AIdro_liPc0iL6g_q8DoXXrOY5Kt5gFvQmGQmr7nvL4TfQZ14w=s900-c-k-c0x00ffffff-no-rj" alt="Neth FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Vibe FM" 
+                    data-logo="https://cdn.onlineradiobox.com/img/l/2/139352.v4.png" 
+                    data-stream-url="https://centova32.instainternet.com/proxy/viberadio1?mp=/1">
+                    <img src="https://cdn.onlineradiobox.com/img/l/2/139352.v4.png" alt="Vibe FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Lak FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKMGZmV6Oj_oMbfihB31D8-wTX8mf_dU7VFw&s" 
+                    data-stream-url="https://r1.comcities.com/proxy/oxmycwll/stream">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKMGZmV6Oj_oMbfihB31D8-wTX8mf_dU7VFw&s" alt="Lak FM Logo">
+                </div>
+                
+                <div class="channel-item" data-name="Laksara FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcZUZHVsvSZCdKFKUAshdeMLtg5MCRruqgBw&s" 
+                    data-stream-url="https://5a1178b42cc03.streamlock.net/laksara/laksara/media_w1414905888_2875.aac">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcZUZHVsvSZCdKFKUAshdeMLtg5MCRruqgBw&s" alt="Laksara FM Logo">
+                </div>
+
+                <div class="channel-item" data-name="Lion FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMn3lWfr_iY9bZGFXPBMfuIOh3F0Mxd0dh8w&s" 
+                    data-stream-url="https://stream-179.zeno.fm/zq6tn92g8yzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ6cTZ0bjkyZzh5enV2IiwiaG9zdCI6InN0cmVhbS0xNzkuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjhhZnJkbVFWVDFpbVhaSlRENTdsV0EiLCJpYXQiOjE3NjYwODIwMzgsImV4cCI6MTc2NjA4MjA5OH0.IGGkrTKSRVXOtsJJ4Nz25quQhY1uZ05yBA3kgCW4WW4">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMn3lWfr_iY9bZGFXPBMfuIOh3F0Mxd0dh8w&s" alt="Lion FM Logo">
+                </div>
+
+                 <div class="channel-item" data-name="Waharaka FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTesruN3pI8gsK60FgLOf4Yh7AWYQPHNsAfiw&s" 
+                    data-stream-url="https://s3.voscast.com:10961/stream">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTesruN3pI8gsK60FgLOf4Yh7AWYQPHNsAfiw&s" alt="Waharaka FM Logo">
+                </div>
+
+                <div class="channel-item" data-name="Seth FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBEU0EIlonNLWrzhdN6qEtnKNCjO0zRKDvUw&s" 
+                    data-stream-url="https://listen.radioking.com/radio/384487/stream/435781">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBEU0EIlonNLWrzhdN6qEtnKNCjO0zRKDvUw&s" alt="Seth FM Logo">
+                </div>
+
+                <div class="channel-item" data-name="Lakviru FM" 
+                    data-logo="https://i1.sndcdn.com/avatars-000520154388-92w8u0-t1080x1080.jpg" 
+                    data-stream-url="https://cp11.serverse.com/proxy/kqxjpewq/stream">
+                    <img src="https://i1.sndcdn.com/avatars-000520154388-92w8u0-t1080x1080.jpg" alt="Lakviru FM Logo">
+                </div>
+
+                <div class="channel-item" data-name="Live FM" 
+                    data-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtbsU7czRGdyreTjyi_yoiTM2LOtkktelWw&s" 
+                    data-stream-url="https://cp11.serverse.com/proxy/livefm?mp=/stream">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmtbsU7czRGdyreTjyi_yoiTM2LOtkktelWw&s" alt="Live FM Logo">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="player-bar" id="player-bar">
+        <audio id="radio-player" preload="none"></audio> 
+        
+        <div class="current-track-info">
+            <img src="images/default_logo.png" alt="Now Playing Logo" class="player-logo" id="player-logo"> 
+            <div class="track-details">
+                <span class="channel-name" id="current-channel-name">SL Radio</span>
+                <span class="track-title" id="track-status">Select a channel...</span>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button class="play-pause-btn" id="play-pause-btn" disabled>
+                <i class="fas fa-play" id="play-icon"></i>
+            </button>
+        </div>
+
+        <div class="volume-control">
+            <i class="fas fa-volume-up" id="volume-icon"></i>
+            <input type="range" min="0" max="100" value="70" class="volume-slider" id="volume-slider" title="ශබ්ද පාලනය">
+        </div>
+    </footer>
+
+    <script src="radio.js"></script>
+
+</body>
+</html>
